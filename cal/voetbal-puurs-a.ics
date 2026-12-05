@@ -1,0 +1,244 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Goalio//Calendrier d'equipe//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Voetbal Puurs · Goalio
+X-WR-TIMEZONE:Europe/Brussels
+X-WR-CALDESC:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:m-06092c5079@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261114T190000Z
+DTEND:20261114T204500Z
+SUMMARY:Loenhout SK A 1-4 Voetbal Puurs
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 12\nhttps://goalio.be/nl/w
+ edstrijd/loenhout-sk-a-voetbal-puurs-a-2026-11-14/
+URL:https://goalio.be/nl/wedstrijd/loenhout-sk-a-voetbal-puurs-a-2026-11-14
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-8ef6f8e8c9@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261121T183000Z
+DTEND:20261121T201500Z
+SUMMARY:Voetbal Puurs 2-0 K. Kalmthout SK
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 13\nhttps://goalio.be/nl/w
+ edstrijd/voetbal-puurs-a-k-kalmthout-sk-a-2026-11-21/
+URL:https://goalio.be/nl/wedstrijd/voetbal-puurs-a-k-kalmthout-sk-a-2026-11
+ -21/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-c4840f39e1@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261128T190000Z
+DTEND:20261128T204500Z
+SUMMARY:SK sGravenwezel-Schilde 0-1 Voetbal Puurs
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 14\nhttps://goalio.be/nl/w
+ edstrijd/sk-sgravenwezel-schilde-a-voetbal-puurs-a-2026-11-28/
+URL:https://goalio.be/nl/wedstrijd/sk-sgravenwezel-schilde-a-voetbal-puurs-
+ a-2026-11-28/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-5c0d2c9575@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261205T183000Z
+DTEND:20261205T201500Z
+SUMMARY:Voetbal Puurs – K. Wuustwezel FC
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 15\nhttps://goalio.be/nl/w
+ edstrijd/voetbal-puurs-a-k-wuustwezel-fc-a-2026-12-05/
+URL:https://goalio.be/nl/wedstrijd/voetbal-puurs-a-k-wuustwezel-fc-a-2026-1
+ 2-05/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-5b5b1fdc6e@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261212T183000Z
+DTEND:20261212T201500Z
+SUMMARY:KFC Brasschaat A – Voetbal Puurs
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 16\nhttps://goalio.be/nl/w
+ edstrijd/kfc-brasschaat-a-voetbal-puurs-a-2026-12-12/
+URL:https://goalio.be/nl/wedstrijd/kfc-brasschaat-a-voetbal-puurs-a-2026-12
+ -12/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-e3d6f31782@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270109T183000Z
+DTEND:20270109T201500Z
+SUMMARY:Voetbal Puurs – K.S.K. Wavria
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 17\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-8c2132ef54@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270116T183000Z
+DTEND:20270116T201500Z
+SUMMARY:Voetbal Puurs – K Ternesse VV
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 18\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-07d377c583@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270123T183000Z
+DTEND:20270123T201500Z
+SUMMARY:Excelsior Mariaburg – Voetbal Puurs
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 19\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-52f7d26755@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270130T183000Z
+DTEND:20270130T201500Z
+SUMMARY:Voetbal Puurs – Ekeren FC A
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 20\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-5eb2099e8b@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270214T140000Z
+DTEND:20270214T154500Z
+SUMMARY:K.F.C. Walem – Voetbal Puurs
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 21\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-4a4fe2fc85@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270220T183000Z
+DTEND:20270220T201500Z
+SUMMARY:Voetbal Puurs – Loenhout SK A
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 22\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-9545dbf50d@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270227T190000Z
+DTEND:20270227T204500Z
+SUMMARY:FC Oppuurs – Voetbal Puurs
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 23\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-5e4a85d9bc@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270306T183000Z
+DTEND:20270306T201500Z
+SUMMARY:Rupel-Boom B – Voetbal Puurs
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 24\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-9570fc8cab@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270313T183000Z
+DTEND:20270313T201500Z
+SUMMARY:Voetbal Puurs – K. Schelle Sp.
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 25\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2ce796f582@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270321T140000Z
+DTEND:20270321T154500Z
+SUMMARY:K. Kalmthout SK – Voetbal Puurs
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 26\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2f55cd35aa@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270403T173000Z
+DTEND:20270403T191500Z
+SUMMARY:Voetbal Puurs – SK sGravenwezel-Schilde
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 27\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-49c93b7008@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270410T173000Z
+DTEND:20270410T191500Z
+SUMMARY:K. Berchem Sp. 2004 B – Voetbal Puurs
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 28\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-034e686b21@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270417T173000Z
+DTEND:20270417T191500Z
+SUMMARY:Voetbal Puurs – KFC Broechem
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 29\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-5e77545542@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270425T130000Z
+DTEND:20270425T144500Z
+SUMMARY:K. Wuustwezel FC – Voetbal Puurs
+DESCRIPTION:2e provinciale Antwerpen A\nSpeeldag 30\nhttps://goalio.be/nl/p
+ loeg/voetbal-puurs-a/
+URL:https://goalio.be/nl/ploeg/voetbal-puurs-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

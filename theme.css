@@ -1,0 +1,22 @@
+/* Goalio — saisons et événements. Chargée après style.css par toutes les pages (lien posé à la construction : footbel/themes.py).
+   Les saisons et les événements changent les IMAGES d'en-tête du site : les fichiers assets/bg-*.webp de public/ sont remplacés à la
+   construction, aucune page n'est modifiée et il n'y a AUCUNE bannière. Pendant un événement qui définit une couleur d'accent, un petit
+   bloc est ajouté à la fin de ce fichier (titres de rubrique, bouton principal, soulignement du menu) ; il disparaît tout seul à la fin.
+   Hors événement, cette feuille ne contient aucune règle : le site est celui de tous les jours. Calendrier : config/themes.json. */
+
+/* ===== événement en cours : saint-nicolas (du 2026-12-02 au 2026-12-07) — bloc généré à la construction du site ===== */
+:root, :root .ph, :root .topbar, :root .footer, :root .tabbar { --saison-accent: #FF7F7F; --saison-encre: #2A0508; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --saison-accent: #B3202E; --saison-encre: #FFFFFF; } }
+:root[data-theme="light"] { --saison-accent: #B3202E; --saison-encre: #FFFFFF; }
+.kicker { color: var(--saison-accent); }
+.kicker::before { background: var(--saison-accent); }
+.btn--signal { background: var(--saison-accent); border-color: var(--saison-accent); color: var(--saison-encre); }
+.btn--signal:hover { background: #FFA5A5; color: var(--saison-encre); }
+.mainnav a.on { box-shadow: inset 0 -2px 0 var(--saison-accent); }
+.tabbar a.on span { box-shadow: inset 0 -2px 0 var(--saison-accent); }
+.tabs a.on { border-color: var(--saison-accent); }
+:focus-visible { outline-color: var(--saison-accent); }
+.search input:focus, .bigsearch input:focus, .findclub input:focus { border-color: var(--saison-accent); }
+.pin[aria-pressed="true"] { border-color: var(--saison-accent); color: var(--saison-accent); }
+.skip { background: var(--saison-accent); color: var(--saison-encre); }
+.spin { border-top-color: var(--saison-accent); }

@@ -1,0 +1,233 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Goalio//Calendrier d'equipe//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:R. Marchin Sport · Goalio
+X-WR-TIMEZONE:Europe/Brussels
+X-WR-CALDESC:https://goalio.be/fr/equipe/r-marchin-sport-a/
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:m-03fd950f11@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261115T133000Z
+DTEND:20261115T151500Z
+SUMMARY:Huccorgne Sports 1-2 R. Marchin Sport
+DESCRIPTION:3e provinciale Liège A\nJournée 13\nhttps://goalio.be/fr/matc
+ h/huccorgne-sports-r-marchin-sport-a-2026-11-15/
+URL:https://goalio.be/fr/match/huccorgne-sports-r-marchin-sport-a-2026-11-1
+ 5/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-5191b51147@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261129T133000Z
+DTEND:20261129T151500Z
+SUMMARY:E.S.F.C. Du Geer 2-6 R. Marchin Sport
+DESCRIPTION:3e provinciale Liège A\nJournée 14\nhttps://goalio.be/fr/matc
+ h/e-s-f-c-du-geer-3-prov-a-liege-r-marchin-sport-a-2026-11-29/
+URL:https://goalio.be/fr/match/e-s-f-c-du-geer-3-prov-a-liege-r-marchin-spo
+ rt-a-2026-11-29/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-97c45f707c@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261206T133000Z
+DTEND:20261206T151500Z
+SUMMARY:R. Fraiture SP – R. Marchin Sport
+DESCRIPTION:3e provinciale Liège A\nJournée 15\nhttps://goalio.be/fr/matc
+ h/r-fraiture-sp-a-r-marchin-sport-a-2026-12-06/
+URL:https://goalio.be/fr/match/r-fraiture-sp-a-r-marchin-sport-a-2026-12-06
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-912e915430@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T204500Z
+SUMMARY:R. Marchin Sport – Entente Sportive Donceel
+DESCRIPTION:3e provinciale Liège A\nJournée 16\nhttps://goalio.be/fr/matc
+ h/r-marchin-sport-a-entente-sportive-donceel-2026-12-12/
+URL:https://goalio.be/fr/match/r-marchin-sport-a-entente-sportive-donceel-2
+ 026-12-12/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-80d9e623fc@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261219T190000Z
+DTEND:20261219T204500Z
+SUMMARY:F.C. Entité Wasseiges – R. Marchin Sport
+DESCRIPTION:3e provinciale Liège A\nJournée 17\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-8d5c395df4@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T204500Z
+SUMMARY:R. Marchin Sport – Royal Stockay Saint-Georges S/M
+DESCRIPTION:3e provinciale Liège A\nJournée 18\nhttps://goalio.be/fr/matc
+ h/r-marchin-sport-a-royal-stockay-saint-georges-s-m-3-prov-a-liege-2027-01
+ -09/
+URL:https://goalio.be/fr/match/r-marchin-sport-a-royal-stockay-saint-george
+ s-s-m-3-prov-a-liege-2027-01-09/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-e4012d45b0@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270116T190000Z
+DTEND:20270116T204500Z
+SUMMARY:R. Marchin Sport – R.E.S. Templiers-Nandrin
+DESCRIPTION:3e provinciale Liège A\nJournée 19\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-fad0a1b8da@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270124T140000Z
+DTEND:20270124T154500Z
+SUMMARY:R. All. Clavinoise S.C. – R. Marchin Sport
+DESCRIPTION:3e provinciale Liège A\nJournée 20\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-dfd4bebe2c@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270130T190000Z
+DTEND:20270130T204500Z
+SUMMARY:R. Marchin Sport – R.S.C. Anthisnois
+DESCRIPTION:3e provinciale Liège A\nJournée 21\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-6f042f399f@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270213T190000Z
+DTEND:20270213T204500Z
+SUMMARY:R. Marchin Sport – J.S. Racour-Lincent
+DESCRIPTION:3e provinciale Liège A\nJournée 22\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-3c490dc23a@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270221T140000Z
+DTEND:20270221T154500Z
+SUMMARY:R. Union Momalloise – R. Marchin Sport
+DESCRIPTION:3e provinciale Liège A\nJournée 23\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-918f5672ba@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270227T190000Z
+DTEND:20270227T204500Z
+SUMMARY:R. Marchin Sport – R.U.S. Stree
+DESCRIPTION:3e provinciale Liège A\nJournée 24\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-6482902bfe@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270314T140000Z
+DTEND:20270314T154500Z
+SUMMARY:Etoile De Faimes – R. Marchin Sport
+DESCRIPTION:3e provinciale Liège A\nJournée 25\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-7268c44695@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270320T190000Z
+DTEND:20270320T204500Z
+SUMMARY:R. Marchin Sport – Entente Amay
+DESCRIPTION:3e provinciale Liège A\nJournée 26\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-45eefd2900@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270404T130000Z
+DTEND:20270404T144500Z
+SUMMARY:R.F.C. Ouffet Warzée – R. Marchin Sport
+DESCRIPTION:3e provinciale Liège A\nJournée 27\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-f795619aae@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270410T180000Z
+DTEND:20270410T194500Z
+SUMMARY:R. Marchin Sport – Huccorgne Sports
+DESCRIPTION:3e provinciale Liège A\nJournée 28\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-b24793443d@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270418T130000Z
+DTEND:20270418T144500Z
+SUMMARY:Royal Stockay Saint-Georges S/M – R. Marchin Sport
+DESCRIPTION:3e provinciale Liège A\nJournée 29\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-8bd1fcdec2@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270425T130000Z
+DTEND:20270425T144500Z
+SUMMARY:R. Marchin Sport – E.S.F.C. Du Geer
+DESCRIPTION:3e provinciale Liège A\nJournée 30\nhttps://goalio.be/fr/equi
+ pe/r-marchin-sport-a/
+URL:https://goalio.be/fr/equipe/r-marchin-sport-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
