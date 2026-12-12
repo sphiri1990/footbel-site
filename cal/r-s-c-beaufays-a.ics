@@ -1,0 +1,230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Goalio//Calendrier d'equipe//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:R.S.C. Beaufays · Goalio
+X-WR-TIMEZONE:Europe/Brussels
+X-WR-CALDESC:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:m-c806f7b2ee@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261115T133000Z
+DTEND:20261115T151500Z
+SUMMARY:RCS Xhorisien 0-1 R.S.C. Beaufays
+DESCRIPTION:1re provinciale Liège\nJournée 13\nhttps://goalio.be/fr/match
+ /rcs-xhorisien-r-s-c-beaufays-a-2026-11-15/
+URL:https://goalio.be/fr/match/rcs-xhorisien-r-s-c-beaufays-a-2026-11-15/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-480fb7d85a@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261129T133000Z
+DTEND:20261129T151500Z
+SUMMARY:E.S. Wanze/Bas-Oha A 1-1 R.S.C. Beaufays
+DESCRIPTION:1re provinciale Liège\nJournée 14\nhttps://goalio.be/fr/match
+ /e-s-wanze-bas-oha-a-r-s-c-beaufays-a-2026-11-29/
+URL:https://goalio.be/fr/match/e-s-wanze-bas-oha-a-r-s-c-beaufays-a-2026-11
+ -29/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-028f022f46@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261206T140000Z
+DTEND:20261206T154500Z
+SUMMARY:R. Union Flémalloise 3-5 R.S.C. Beaufays
+DESCRIPTION:1re provinciale Liège\nJournée 15\nhttps://goalio.be/fr/match
+ /r-union-flemalloise-a-r-s-c-beaufays-a-2026-12-06/
+URL:https://goalio.be/fr/match/r-union-flemalloise-a-r-s-c-beaufays-a-2026-
+ 12-06/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-dcbc93a649@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T204500Z
+SUMMARY:R.S.C. Beaufays – R. Espoir Minerois
+DESCRIPTION:1re provinciale Liège\nJournée 16\nhttps://goalio.be/fr/match
+ /r-s-c-beaufays-a-r-espoir-minerois-2026-12-12/
+URL:https://goalio.be/fr/match/r-s-c-beaufays-a-r-espoir-minerois-2026-12-1
+ 2/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2f1367bab2@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261220T133000Z
+DTEND:20261220T151500Z
+SUMMARY:K.F.C. Eupen 1963 – R.S.C. Beaufays
+DESCRIPTION:1re provinciale Liège\nJournée 17\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-c84386af65@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T204500Z
+SUMMARY:R.S.C. Beaufays – K.F.C. Weywertz
+DESCRIPTION:1re provinciale Liège\nJournée 18\nhttps://goalio.be/fr/match
+ /r-s-c-beaufays-a-k-f-c-weywertz-2027-01-09/
+URL:https://goalio.be/fr/match/r-s-c-beaufays-a-k-f-c-weywertz-2027-01-09/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-f902ab93c6@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270116T190000Z
+DTEND:20270116T204500Z
+SUMMARY:R.S.C. Beaufays – R.F.C. Warsage
+DESCRIPTION:1re provinciale Liège\nJournée 19\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-a5d69c72b6@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270124T133000Z
+DTEND:20270124T151500Z
+SUMMARY:R.F.C. Croatia Wandre A – R.S.C. Beaufays
+DESCRIPTION:1re provinciale Liège\nJournée 20\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-50f943af3f@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270130T190000Z
+DTEND:20270130T204500Z
+SUMMARY:R.S.C. Beaufays – R. Etoile Sp. Dalhemoise
+DESCRIPTION:1re provinciale Liège\nJournée 21\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-d893289785@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270214T140000Z
+DTEND:20270214T154500Z
+SUMMARY:Royal Football Club Wallonia Hannut – R.S.C. Beaufays
+DESCRIPTION:1re provinciale Liège\nJournée 22\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-85742c303f@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270220T190000Z
+DTEND:20270220T204500Z
+SUMMARY:R.S.C. Beaufays – F.C. Welkenraedt
+DESCRIPTION:1re provinciale Liège\nJournée 23\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-5f5298e0ce@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270227T190000Z
+DTEND:20270227T204500Z
+SUMMARY:R.S.C. Beaufays – JS Fizoise
+DESCRIPTION:1re provinciale Liège\nJournée 24\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-f464c4478a@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270313T190000Z
+DTEND:20270313T204500Z
+SUMMARY:FC. Ster Francorchamps – R.S.C. Beaufays
+DESCRIPTION:1re provinciale Liège\nJournée 25\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-68c7ddee90@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270320T190000Z
+DTEND:20270320T204500Z
+SUMMARY:R.S.C. Beaufays – Etoile De Faimes
+DESCRIPTION:1re provinciale Liège\nJournée 26\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-dab498f757@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270404T130000Z
+DTEND:20270404T144500Z
+SUMMARY:R. Herve F.C. – R.S.C. Beaufays
+DESCRIPTION:1re provinciale Liège\nJournée 27\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-b1f6750012@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270410T180000Z
+DTEND:20270410T194500Z
+SUMMARY:R.S.C. Beaufays – RCS Xhorisien
+DESCRIPTION:1re provinciale Liège\nJournée 28\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-4ce64b4e41@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270418T130000Z
+DTEND:20270418T144500Z
+SUMMARY:K.F.C. Weywertz – R.S.C. Beaufays
+DESCRIPTION:1re provinciale Liège\nJournée 29\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-be2ade2802@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270425T130000Z
+DTEND:20270425T144500Z
+SUMMARY:R.S.C. Beaufays – E.S. Wanze/Bas-Oha A
+DESCRIPTION:1re provinciale Liège\nJournée 30\nhttps://goalio.be/fr/equip
+ e/r-s-c-beaufays-a/
+URL:https://goalio.be/fr/equipe/r-s-c-beaufays-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

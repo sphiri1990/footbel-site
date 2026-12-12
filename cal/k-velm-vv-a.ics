@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Goalio//Calendrier d'equipe//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:K. Velm VV · Goalio
+X-WR-TIMEZONE:Europe/Brussels
+X-WR-CALDESC:https://goalio.be/nl/ploeg/k-velm-vv-a/
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:m-c6f895d2ea@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261114T190000Z
+DTEND:20261114T204500Z
+SUMMARY:K. St. Elen 2-3 K. Velm VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 12\nhttps://goalio.be/nl/wedst
+ rijd/k-st-elen-a-k-velm-vv-a-2026-11-14/
+URL:https://goalio.be/nl/wedstrijd/k-st-elen-a-k-velm-vv-a-2026-11-14/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-43f24a13db@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261121T190000Z
+DTEND:20261121T204500Z
+SUMMARY:K. Velm VV 1-2 K. Lindelhoeven VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 13\nhttps://goalio.be/nl/wedst
+ rijd/k-velm-vv-a-k-lindelhoeven-vv-a-2026-11-21/
+URL:https://goalio.be/nl/wedstrijd/k-velm-vv-a-k-lindelhoeven-vv-a-2026-11-
+ 21/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-3dd717b3ec@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261128T190000Z
+DTEND:20261128T204500Z
+SUMMARY:Kadijk SK 5-2 K. Velm VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 14\nhttps://goalio.be/nl/wedst
+ rijd/kadijk-sk-a-k-velm-vv-a-2026-11-28/
+URL:https://goalio.be/nl/wedstrijd/kadijk-sk-a-k-velm-vv-a-2026-11-28/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-5eaf65fb60@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261205T190000Z
+DTEND:20261205T204500Z
+SUMMARY:K. Velm VV 3-2 Torpedo Hasselt A
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 15\nhttps://goalio.be/nl/wedst
+ rijd/k-velm-vv-a-torpedo-hasselt-a-2026-12-05/
+URL:https://goalio.be/nl/wedstrijd/k-velm-vv-a-torpedo-hasselt-a-2026-12-05
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-16da6a28a2@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T204500Z
+SUMMARY:K. Velm VV – FC Landen
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 16\nhttps://goalio.be/nl/wedst
+ rijd/k-velm-vv-a-fc-landen-a-2026-12-12/
+URL:https://goalio.be/nl/wedstrijd/k-velm-vv-a-fc-landen-a-2026-12-12/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-fb5e90514f@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270110T133000Z
+DTEND:20270110T151500Z
+SUMMARY:Herk-De-Stad FC – K. Velm VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 17\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-3ae12402ea@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270116T183000Z
+DTEND:20270116T201500Z
+SUMMARY:KFC Helson Helchteren – K. Velm VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 18\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-3c3fefdca7@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270123T190000Z
+DTEND:20270123T204500Z
+SUMMARY:K. Velm VV – Turkse Rangers
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 19\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-170d24e238@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270130T190000Z
+DTEND:20270130T204500Z
+SUMMARY:Park Houthalen A – K. Velm VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 20\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-283d11ce99@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270213T190000Z
+DTEND:20270213T204500Z
+SUMMARY:K. Velm VV – Kadijk SK
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 21\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-0f29d16cf0@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270221T140000Z
+DTEND:20270221T154500Z
+SUMMARY:Torpedo Hasselt A – K. Velm VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 22\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-a2d7c2ebcb@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270227T190000Z
+DTEND:20270227T204500Z
+SUMMARY:K. Velm VV – Zonhoven United A
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 23\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-3da5b9c2e8@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270307T140000Z
+DTEND:20270307T154500Z
+SUMMARY:K. FC Anadol – K. Velm VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 24\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-379e21faf7@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270313T190000Z
+DTEND:20270313T204500Z
+SUMMARY:K. Velm VV – W. Koersel
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 25\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-16b664c5c3@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270321T140000Z
+DTEND:20270321T154500Z
+SUMMARY:Kortessemse VV A – K. Velm VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 26\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-c10d3a0215@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270403T180000Z
+DTEND:20270403T194500Z
+SUMMARY:K. Velm VV – K. St. Elen
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 27\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-b2f201fa53@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270410T173000Z
+DTEND:20270410T191500Z
+SUMMARY:Vlijtingen VV – K. Velm VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 28\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-3bdb135cf6@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270417T180000Z
+DTEND:20270417T194500Z
+SUMMARY:K. Lindelhoeven VV – K. Velm VV
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 29\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-b11ca234e3@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270425T130000Z
+DTEND:20270425T144500Z
+SUMMARY:K. Velm VV – VV Hoeselt A
+DESCRIPTION:1e provinciale Limburg\nSpeeldag 30\nhttps://goalio.be/nl/ploeg
+ /k-velm-vv-a/
+URL:https://goalio.be/nl/ploeg/k-velm-vv-a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

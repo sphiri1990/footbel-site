@@ -1,0 +1,244 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Goalio//Calendrier d'equipe//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:K. Sint-Eloois-Winkel Sp. · Goalio
+X-WR-TIMEZONE:Europe/Brussels
+X-WR-CALDESC:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:m-d6a8e3d1f6@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:K. Sint-Eloois-Winkel Sp. 5-1 SK Staden
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 12\nhttps://goalio.b
+ e/nl/wedstrijd/k-sint-eloois-winkel-sp-sk-staden-2026-11-14/
+URL:https://goalio.be/nl/wedstrijd/k-sint-eloois-winkel-sp-sk-staden-2026-1
+ 1-14/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-95b52dfbf9@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261122T140000Z
+DTEND:20261122T154500Z
+SUMMARY:VKW Vleteren 2-4 K. Sint-Eloois-Winkel Sp.
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 13\nhttps://goalio.b
+ e/nl/wedstrijd/vkw-vleteren-k-sint-eloois-winkel-sp-2026-11-22/
+URL:https://goalio.be/nl/wedstrijd/vkw-vleteren-k-sint-eloois-winkel-sp-202
+ 6-11-22/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-d4390efe95@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261128T170000Z
+DTEND:20261128T184500Z
+SUMMARY:K. Sint-Eloois-Winkel Sp. 1-3 Ol. Ledegem
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 14\nhttps://goalio.b
+ e/nl/wedstrijd/k-sint-eloois-winkel-sp-ol-ledegem-2026-11-28/
+URL:https://goalio.be/nl/wedstrijd/k-sint-eloois-winkel-sp-ol-ledegem-2026-
+ 11-28/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-26ac3f706e@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261206T133000Z
+DTEND:20261206T151500Z
+SUMMARY:BS Geluveld 0-2 K. Sint-Eloois-Winkel Sp.
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 15\nhttps://goalio.b
+ e/nl/wedstrijd/bs-geluveld-k-sint-eloois-winkel-sp-2026-12-06/
+URL:https://goalio.be/nl/wedstrijd/bs-geluveld-k-sint-eloois-winkel-sp-2026
+ -12-06/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-ec27933a20@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T184500Z
+SUMMARY:K. Sint-Eloois-Winkel Sp. – VV Alveringem
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 16\nhttps://goalio.b
+ e/nl/wedstrijd/k-sint-eloois-winkel-sp-vv-alveringem-2026-12-12/
+URL:https://goalio.be/nl/wedstrijd/k-sint-eloois-winkel-sp-vv-alveringem-20
+ 26-12-12/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-dc3099d9be@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20261220T140000Z
+DTEND:20261220T154500Z
+SUMMARY:K. SV De Ruiter Roes. – K. Sint-Eloois-Winkel Sp.
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 17\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-ad4281ffc2@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270116T170000Z
+DTEND:20270116T184500Z
+SUMMARY:K. Sint-Eloois-Winkel Sp. – R.T.S.C. Proven
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 18\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-e2161f0c35@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270123T170000Z
+DTEND:20270123T184500Z
+SUMMARY:K. Sint-Eloois-Winkel Sp. – VKW Vleteren
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 19\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-9965d11aa5@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270131T140000Z
+DTEND:20270131T154500Z
+SUMMARY:K. Sassp. Boezinge B – K. Sint-Eloois-Winkel Sp.
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 20\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-084776e571@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270213T170000Z
+DTEND:20270213T184500Z
+SUMMARY:K. Sint-Eloois-Winkel Sp. – Sp. Dikkebus
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 21\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-42a32b0b0e@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270221T140000Z
+DTEND:20270221T154500Z
+SUMMARY:SK Staden – K. Sint-Eloois-Winkel Sp.
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 22\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-0a1eb8f806@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270227T170000Z
+DTEND:20270227T184500Z
+SUMMARY:K. Sint-Eloois-Winkel Sp. – VK Langemark-Poelkapelle
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 23\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-70a0294051@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270307T140000Z
+DTEND:20270307T154500Z
+SUMMARY:K.W.S. Club Lauwe B – K. Sint-Eloois-Winkel Sp.
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 24\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-47555aeb67@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270313T170000Z
+DTEND:20270313T184500Z
+SUMMARY:K. Sint-Eloois-Winkel Sp. – Sp. Kruiseke
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 25\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-e0060bff17@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270321T140000Z
+DTEND:20270321T154500Z
+SUMMARY:Ol. Ledegem – K. Sint-Eloois-Winkel Sp.
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 26\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-116f7dc8a8@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270403T160000Z
+DTEND:20270403T174500Z
+SUMMARY:K. Sint-Eloois-Winkel Sp. – BS Geluveld
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 27\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-4a89a9d5b5@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270411T130000Z
+DTEND:20270411T144500Z
+SUMMARY:S.C.T. Menen – K. Sint-Eloois-Winkel Sp.
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 28\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-e5b1c538d0@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270417T160000Z
+DTEND:20270417T174500Z
+SUMMARY:K. Sint-Eloois-Winkel Sp. – FC Dadizele Sport
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 29\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-e7656970db@goalio.be
+DTSTAMP:20260701T000000Z
+DTSTART:20270425T130000Z
+DTEND:20270425T144500Z
+SUMMARY:K. VP Gits – K. Sint-Eloois-Winkel Sp.
+DESCRIPTION:3e provinciale West-Vlaanderen B\nSpeeldag 30\nhttps://goalio.b
+ e/nl/ploeg/k-sint-eloois-winkel-sp/
+URL:https://goalio.be/nl/ploeg/k-sint-eloois-winkel-sp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
